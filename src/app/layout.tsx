@@ -7,6 +7,7 @@ import { HazardReportsProvider } from '@/context/HazardReportsContext';
 import { FirebaseClientProvider } from '@/firebase';
 import { NeedsProvider } from '@/context/NeedsContext';
 import { IoTDeviceProvider } from '@/context/IoTDeviceContext';
+import Script from 'next/script';
 
 export const metadata: Metadata = {
   title: 'SamudraSetu - Crowdsourced Ocean Hazard Reporting',
@@ -38,6 +39,12 @@ export default function RootLayout({
                       <Footer />
                   </div>
                   <Toaster />
+                  <Script
+  src="https://dev.privyzen.com/embed/dsar.js"
+  data-slug="g3-workspace-9cm7"
+  data-domain="01a2985b-0270-766a-936e-2a08ca5c8f04"
+  strategy="afterInteractive"
+/>
                 </IoTDeviceProvider>
               </NeedsProvider>
             </HazardReportsProvider>
